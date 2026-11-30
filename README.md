@@ -7,7 +7,7 @@ Tableau or Crystal Reports at). Broken files are included on purpose so you can 
 
 ## Demo run
 
-![Demo run of run_demo.py: SFTP ingest, SQL investigations, CSV exports](screenshot/%demo-run.png)
+![Demo run of run_demo.py: SFTP ingest, SQL investigations, CSV exports](screenshot/demo-run.png)
 
 One run of `python run_demo.py`, in three stages:
 
