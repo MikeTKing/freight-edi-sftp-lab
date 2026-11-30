@@ -1,0 +1,8 @@
+# Optional: a real OpenSSH SFTP server instead of the in-process test server.
+# Start: docker compose up -d     Drop files into ./sftp_root/inbound then run the ingest with --source sftp
+services:
+  sftp:
+    image: atmoz/sftp
+    ports: ["2222:22"]
+    volumes: ["./sftp_root/inbound:/home/partner/inbound"]
+    command: partner:secret:1001

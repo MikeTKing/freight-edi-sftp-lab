@@ -1,0 +1,5 @@
+lab.db
+logs/
+reports/
+sftp_root/
+__pycache__/
